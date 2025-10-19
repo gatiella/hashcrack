@@ -1,0 +1,120 @@
+# HashCrack Default Rules File
+# Format: Rule commands (similar to Hashcat/John the Ripper)
+#
+# Rule commands:
+#   :  - Do nothing (passthrough)
+#   l  - Convert to lowercase
+#   u  - Convert to uppercase
+#   c  - Capitalize first letter
+#   t  - Toggle case
+#   r  - Reverse
+#   d  - Duplicate
+#   $X - Append character X
+#   ^X - Prepend character X
+#   [  - Delete first character
+#   ]  - Delete last character
+#   L  - Leet speak
+
+# No transformation
+:
+
+# Case transformations
+l
+u
+c
+
+# Common number appends
+$1
+$2
+$3
+$!
+$@
+$#
+
+# Capitalize + numbers (very common pattern)
+c$1
+c$2
+c$3
+c$!
+c$@
+c$#
+c$1$2
+c$1$2$3
+c$1$!
+c$@$#
+
+# Common year patterns
+c$2$0
+c$2$1
+c$2$2
+c$2$3
+c$2$4
+c$2$5
+$2$0$2$0
+$2$0$2$1
+$2$0$2$2
+$2$0$2$3
+$2$0$2$4
+$2$0$2$5
+
+# Number sequences
+$1$2$3
+$3$2$1
+$1$2$3$4
+$4$3$2$1
+$1$2$3$4$5$6
+
+# Special character combinations
+$!$!
+$@$@
+$#$#
+$!$@$#
+$@$!$#
+
+# Leet speak
+L
+c L
+L$1
+L$!
+c L$1
+c L$!
+
+# Reverse patterns
+r
+c r
+r$1
+r$!
+
+# Duplicate
+d
+c d
+
+# Delete and append
+]$!
+]$1
+]$@
+[$1
+[$!
+
+# Complex transformations
+c$p$a$s$s
+c$1$2$3$!
+c$@$d$m$i$n
+c$t$e$s$t$1
+
+# Common suffixes
+$!$2$3
+$1$@$#
+$a$b$c
+$x$y$z
+
+# Year + special char
+$2$0$2$4$!
+$2$0$2$5$!
+$2$0$2$4$@
+$2$0$2$5$@
+
+# Toggle case variants
+t$1
+t$!
+t$1$2$3

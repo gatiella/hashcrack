@@ -1,0 +1,118 @@
+# Common Password Patterns
+# These are common base words that are often used in passwords
+
+# Generic passwords
+password
+Password
+PASSWORD
+pass
+Pass
+
+# Admin/Root
+admin
+Admin
+administrator
+root
+Root
+superuser
+guest
+
+# Common words
+welcome
+Welcome
+letmein
+login
+master
+secret
+
+# Keyboard patterns
+qwerty
+asdfgh
+zxcvbn
+qwertyuiop
+asdfghjkl
+1qaz2wsx
+qazwsx
+
+# Number sequences
+123456
+12345678
+123456789
+1234567890
+987654321
+000000
+111111
+
+# Names (common)
+michael
+jessica
+matthew
+ashley
+jennifer
+joshua
+amanda
+daniel
+david
+james
+robert
+john
+mary
+patricia
+linda
+
+# Dates/Months
+january
+february
+march
+april
+june
+july
+august
+september
+october
+november
+december
+summer
+winter
+spring
+autumn
+
+# Sports
+football
+baseball
+basketball
+soccer
+hockey
+tennis
+
+# Animals
+monkey
+dragon
+tiger
+lion
+bear
+eagle
+shark
+wolf
+
+# Colors
+black
+white
+blue
+red
+green
+yellow
+orange
+purple
+
+# Misc common
+sunshine
+shadow
+master
+princess
+starwars
+superman
+batman
+love
+hello
+awesome
